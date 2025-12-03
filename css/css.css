@@ -1,0 +1,204 @@
+body {
+    /*
+    Para hacer que la pagina ocupe un 60% se ponen unos paddings laterales de 20% por cada lado 
+    padding-left: 20%;
+    padding-right: 20%; 
+    */
+    padding-left: 2%;
+    padding-right: 2%;
+    font-family:'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: rgb(250, 248, 114);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+h1, h2, h3 {
+    color: rgb(42, 209, 50);
+}
+h2 {
+    font-size: 40px;
+}
+h3 {
+    font-size: 30px;
+}
+p {
+    font-size: medium;
+}
+a {
+    font-size: 30px;
+}
+header {
+    background-color: rgb(42, 209, 50);
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-left: 1%;
+    padding-right: 1%;
+    padding-top: 1%;
+    padding-bottom: 1%;
+}
+.headerIzq {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.headerIzq img {
+    height: 70px;
+}
+.headerIzq a {
+    color: white;
+    padding-left: 15px;
+}
+.headerDer {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: 30px;
+    padding-right: 30px;    
+}
+.headerDer a {
+    text-decoration: none;
+    color: white;;
+}
+.container {
+    display: flex;
+    flex-direction: column;
+    padding-top: 30px;
+    gap: 30px;
+}
+.bloque1 {
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+}
+.bloque1 img {
+    width: 100%;
+    height:500px;
+    object-fit: cover;
+}
+.galeria {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: auto auto 1fr auto;
+    gap: 10px;
+}
+.galeria img {
+    width: 100%;
+    border-radius: 10px;
+    object-fit: fill;   
+    height: 200px;
+    object-fit: cover;
+}
+.fiestas {
+    display: flex;
+    gap: 30px;
+}
+.fiestas h3 {
+    justify-content: flex-start;
+}
+.bloque3  {
+    width: 50%;
+    border-radius: 10px;
+    background-color: rgb(48, 170, 252);
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    padding-top: 30px;
+    padding-right: 15px;
+    align-items: center;
+}
+.bloque4  {
+    width: 50%;
+    border-radius: 10px;
+    background-color: rgb(48, 170, 252);
+    display: flex;
+    flex-direction: column;
+    padding-left: 15px;
+    padding-top: 30px;
+    padding-right: 15px;
+    align-items: center;
+}
+.bloque3 img {
+    width: 85%;
+    display: flex;
+    border-radius: 10px;
+}
+.bloque4 img {
+    width: 85%;
+    align-items: center;
+    border-radius: 10px;
+}
+.bloque5 {
+    background-color: rgb(48, 170, 252);
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.bloque5Contenido {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: center;
+    gap: 25px;
+    padding-right: 30px;
+    padding-bottom: 40px;
+    padding-left: 30px;
+}
+.bloque5Contenido img {
+    width: 250px;
+    border-radius: 10px;
+}
+footer {
+    display: flex;
+    flex-direction: column;
+    background-color: rgb(42, 209, 50);
+    align-items: center;
+    justify-content: center;
+    padding-bottom: 30px;
+}
+footer img {
+    width: 30px;
+}
+@media (max-width:577px) {
+    a {
+        font-size: 18px;
+    }
+    .headerDer {
+        flex-direction: column;
+        gap: 10px;
+        padding-right: 10px;    
+    }
+    .galeria {
+        grid-template-columns: 1fr;
+        grid-template-rows: auto auto 1fr auto;
+        gap: 10px;
+    }
+    .fiestas {
+        flex-direction: column;
+        gap: 30px;
+        padding-right: 35px;
+    }
+    .bloque3, .bloque4 {
+        width: 100%;
+    }
+    .bloque5Contenido {
+        flex-direction: column;
+    }
+}    
+@media (min-width: 577px) and (max-width: 992px ) {
+    a {
+        font-size: 20px;
+    }
+    .headerDer {
+        padding-right: 20px;    
+    }
+    .galeria {
+    grid-template-columns: 1fr 1fr;
+    grid-template-rows: auto auto 1fr auto;
+    gap: 10px;
+    }
+    .bloque5Contenido {
+        flex-direction: row;
+    }
+}
